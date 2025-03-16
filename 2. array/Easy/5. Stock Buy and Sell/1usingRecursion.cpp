@@ -31,3 +31,4 @@ int main() {
     cout << maximumProfit(arr) << endl; // Output: 865
     return 0;
 }
+
